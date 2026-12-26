@@ -112,3 +112,15 @@ button[type="submit"] {
   margin: 16px 0;
   box-shadow: 1px 2px 0.5em lightgray;
 }
+
+a {
+  color: orangered;
+}
+
+a:hover {
+  color: orange;
+}
+
+a:active {
+  color: blue;
+}
