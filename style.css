@@ -86,9 +86,19 @@ form {
 
 input {
   width: min(300px, 80%);
-  line-height: 2;
+  line-height: 2.5;
   border: 1px solid #E5E7EB;
   border-radius: 5px;
+  outline: none;
+}
+
+input:focus {
+  border: 1px solid blue;
+  box-shadow: 1px 2px 4px gray;
+}
+
+input[type="password"]:user-invalid {
+  border: 1px solid red;
 }
 
 button[type="submit"] {
