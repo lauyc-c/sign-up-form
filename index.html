@@ -12,47 +12,52 @@
       <img src="images/cristofer-maximilian-uQDRDqpYJHI-unsplash.jpg" alt="sunset beach background">
       <div id="logo">Far Destination</div>
     </header>
-    <form action="" method="post">
+    <main>
       <p>Don't you want to go somehwere else?</p><br>
       <p>Whether to relax or to have fun, your next destination is waiting for you.</p><br>
       <p>Are you ready?</p><br>
 
-      <fieldset>
-        <legend>Sign Up now!</legend>
+      <section class="form-inputs">
+        <h1>Sign Up now!</h1>
 
-        <div class="form-field">
-          <label for="first-name">FIRST NAME</label>
-          <input type="text" id="first-name">
-        </div>
+        <form id="sign-up" action="/" method="post">
+          <div class="form-field">
+            <label for="first-name">FIRST NAME</label>
+            <input type="text" id="first-name">
+          </div>
 
-        <div class="form-field">
-          <label for="last-name">LAST NAME</label>
-          <input type="text" id="last-name">
-        </div>
+          <div class="form-field">
+            <label for="last-name">LAST NAME</label>
+            <input type="text" id="last-name">
+          </div>
 
-        <div class="form-field">
-          <label for="mail">EMAIL</label>
-          <input type="email" id="mail">
-        </div>
+          <div class="form-field">
+            <label for="mail">EMAIL</label>
+            <input type="email" id="mail">
+          </div>
 
-        <div class="form-field">
-          <label for="phone-no">PHONE NUMBER</label>
-          <input type="tel" id="phone-no">
-        </div>
+          <div class="form-field">
+            <label for="phone-no">PHONE NUMBER</label>
+            <input type="tel" id="phone-no">
+          </div>
 
-        <div class="form-field">
-          <label for="password">PASSWORD</label>
-          <input type="password" id="password">
-        </div>
+          <div class="form-field">
+            <label for="password">PASSWORD</label>
+            <input type="password" id="password">
+          </div>
 
-        <div class="form-field">
-          <label for="confirm-password">CONFIRM PASSWORD</label>
-          <input type="password" id="confirm-password">
-        </div>
+          <div class="form-field">
+            <label for="confirm-password">CONFIRM PASSWORD</label>
+            <input type="password" id="confirm-password">
+          </div>
+        </form>
         
-      </fieldset>
-      <button type="submit">Sign Up</button>
-    </form>
+      </section>
+      <section class="sign-up">
+        <button type="submit" form="sign-up">Sign Up</button>
+      </section>
+      
+    </main>
   </div>
 </body>
 </html>
