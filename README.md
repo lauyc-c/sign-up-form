@@ -2,6 +2,8 @@
 
 A sign-up form page as part of [The Odin Project](https://www.theodinproject.com/) curriculum. Built using basic HTML and CSS with flexbox and form validation.
 
+[Live site](https://lauyc-c.github.io/sign-up-form/)
+
 ## Features
 
 - **Two-column layout**: A sidebar with a background image and a logo with a transparent background, and the main section containing the description text and the sign-up form.
